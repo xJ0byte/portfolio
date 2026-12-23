@@ -28,7 +28,7 @@
          "destructive-foreground":"210 20% 98%"
       },
       "custom_cursor":{
-         "enabled":false,
+         "enabled":true,
          "sparkles":true,
          "transitions":true,
          "move_speed":0.05
